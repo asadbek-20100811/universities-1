@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University - Yangiliklar</title>
+  <link rel="icon" type="image/png" href="2.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-bg"></div>
+
+  <div class="site-shell">
+    <header class="topbar">
+      <div class="brand-block">
+        <a href="2.png" target="_blank" rel="noreferrer">
+          <img class="brand-logo" src="2.png" alt="University logo">
+        </a>
+        <div>
+          <div class="brand-name">University</div>
+          <p class="brand-note">Oliy ta'lim katalogi</p>
+        </div>
+      </div>
+
+      <nav class="main-nav">
+        <a href="index.html">Bosh sahifa</a>
+        <a href="universities.html">Oliygohlar</a>
+        <a href="news.html" class="is-active">Yangiliklar</a>
+        <a href="scores.html">Ballar</a>
+        <a href="contests.html">Tanlovlar</a>
+      </nav>
+
+      <div class="top-actions">
+        <button class="theme-btn" id="theme-toggle" type="button" aria-label="Tema almashtirish">Tema</button>
+        <a class="login-link" href="login.html">Kirish</a>
+        <a class="admin-link" id="admin-link" href="admin.html">Admin</a>
+        <span class="user-pill" id="user-pill" aria-live="polite"></span>
+      </div>
+    </header>
+
+    <main class="page-content">
+      <section class="features-section">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Yangiliklar</span>
+            <h2>Universitet va qabul bo'yicha yangiliklar</h2>
+          </div>
+          <p>Internet mavjud bo'lsa, universitetlar, qabul, abituriyent va oliy ta'limga oid yangiliklar avtomatik yuklanadi va yangilanadi.</p>
+        </div>
+
+        <div class="news-toolbar">
+          <div class="news-status">
+            <strong id="news-status-label">Yangiliklar yuklanmoqda...</strong>
+            <span id="news-updated-at">So'nggi yangilanish kutilmoqda</span>
+          </div>
+          <button class="primary-btn" id="refresh-news-btn" type="button">Yangilash</button>
+        </div>
+
+        <div class="news-grid" id="news-feed">
+          <article class="feature-card">
+            <h3>Yuklanmoqda...</h3>
+            <p>Universitet va qabul yangiliklari hozir yuklanmoqda.</p>
+          </article>
+        </div>
+
+        <div class="news-grid" id="manual-news-feed" hidden></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>University</strong>
+        <p>Qabul, universitet va abituriyentlar uchun muhim yangiliklarni bir joyda kuzating.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Bosh sahifa</a>
+        <a href="universities.html">Oliygohlar</a>
+        <a href="news.html">Yangiliklar</a>
+        <a href="scores.html">Ballar</a>
+        <a href="contests.html">Tanlovlar</a>
+      </div>
+      <div class="site-signature">Asadbek Bahriddinov sayti</div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

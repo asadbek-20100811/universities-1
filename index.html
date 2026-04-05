@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University</title>
+  <link rel="icon" type="image/png" href="2.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-bg"></div>
+
+  <div class="site-shell">
+    <header class="topbar">
+      <div class="brand-block">
+        <a href="2.png" target="_blank" rel="noreferrer">
+          <img class="brand-logo" src="2.png" alt="University logo">
+        </a>
+        <div>
+          <div class="brand-name">University</div>
+          <p class="brand-note">Oliy ta'lim katalogi</p>
+        </div>
+      </div>
+
+      <nav class="main-nav">
+        <a href="index.html" class="is-active">Bosh sahifa</a>
+        <a href="universities.html">Oliygohlar</a>
+        <a href="news.html">Yangiliklar</a>
+        <a href="scores.html">Ballar</a>
+        <a href="contests.html">Tanlovlar</a>
+      </nav>
+
+      <div class="top-actions">
+        <button class="theme-btn" id="theme-toggle" type="button" aria-label="Tema almashtirish">Tema</button>
+        <a class="login-link" href="login.html">Kirish</a>
+        <a class="admin-link" id="admin-link" href="admin.html">Admin</a>
+        <span class="user-pill" id="user-pill" aria-live="polite"></span>
+      </div>
+    </header>
+
+    <main class="page-content">
+      <section class="hero-card reveal">
+        <div class="hero-copy">
+          <span class="eyebrow">Universitet topish va solishtirish</span>
+          <h1>O'zbekistondagi eng muhim universitet ma'lumotlarini bitta zamonaviy platformada ko'ring.</h1>
+          <p class="hero-lead">
+            University abituriyent va talabalar uchun qulay platforma: universitetlar katalogi, qabul yangiliklari,
+            olimpiada va tanlovlar, tezkor qidiruv va foydali havolalar bitta joyda jamlangan.
+          </p>
+
+          <div class="search-box">
+            <input id="search-input" type="text" placeholder="Universitet nomi yoki hudud bo'yicha qidiring">
+            <button id="search-btn" type="button">Qidirish</button>
+          </div>
+
+          <div class="hero-chip-row">
+            <button class="hero-chip" type="button" data-home-query="Toshkent shahri">Toshkent shahri</button>
+            <button class="hero-chip" type="button" data-home-query="Samarqand">Samarqand</button>
+            <button class="hero-chip" type="button" data-home-query="Andijon davlat universiteti">ADU</button>
+            <button class="hero-chip" type="button" data-home-query="TATU">TATU</button>
+          </div>
+
+          <div class="hero-actions">
+            <a class="primary-link" href="universities.html">Universitetlarni ko'rish</a>
+            <a class="soft-link" href="contests.html">Tanlovlarni ko'rish</a>
+          </div>
+
+          <div class="hero-stats">
+            <article>
+              <strong>200+</strong>
+              <span>universitet ro'yxatda</span>
+            </article>
+            <article>
+              <strong>14</strong>
+              <span>hudud bo'yicha qidiruv</span>
+            </article>
+            <article>
+              <strong>3 tur</strong>
+              <span>xususiy, davlat va xalqaro</span>
+            </article>
+          </div>
+
+          <div class="trust-strip">
+            <span>Qidiruv</span>
+            <span>Yangiliklar</span>
+            <span>Tanlovlar</span>
+            <span>Qabul</span>
+            <span>Oliygohlar</span>
+          </div>
+        </div>
+
+        <aside class="hero-side">
+          <div class="hero-image-card">
+            <img src="hero.png" alt="Talabalar va universitet rasmi" class="hero-image">
+            <div class="hero-image-overlay">
+              <span class="panel-tag">University</span>
+              <h3>Talabalar uchun qulay universitet katalogi</h3>
+              <p>Qidiruvdan boshlang, universitetni toping, yangilikni kuzating va tanlovga qatnashing.</p>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="features-section reveal">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Tezkor bo'limlar</span>
+            <h2>Kerakli sahifaga tez o'ting</h2>
+          </div>
+          <p>Abituriyent yoki talaba bo'lsangiz, eng ko'p ishlatiladigan bo'limlar quyida jamlandi.</p>
+        </div>
+
+        <div class="feature-grid home-shortcuts">
+          <a class="feature-card shortcut-card" href="universities.html">
+            <span class="badge">Katalog</span>
+            <h3>200+ universitet ro'yxati</h3>
+            <p>Viloyat, tur va nom bo'yicha qidirib, mos oliygohlarni toping.</p>
+          </a>
+          <a class="feature-card shortcut-card" href="news.html">
+            <span class="badge">Yangilik</span>
+            <h3>Qabul va universitet yangiliklari</h3>
+            <p>Abituriyentlar uchun muhim e'lonlar, qabul va ta'limga oid yangiliklar.</p>
+          </a>
+          <a class="feature-card shortcut-card" href="contests.html">
+            <span class="badge">Imkoniyat</span>
+            <h3>Tanlov va olimpiadalar</h3>
+            <p>O'zbekiston va xalqaro bepul tanlovlarga qatnashish havolalari.</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="features-section reveal">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Yo'l xaritasi</span>
+            <h2>Saytdan qanday foydalansangiz qulay bo'ladi</h2>
+          </div>
+          <p>Birinchi marta kirayotgan foydalanuvchi uchun eng to'g'ri ketma-ketlik.</p>
+        </div>
+
+        <div class="feature-grid roadmap-grid">
+          <article class="feature-card roadmap-card">
+            <span class="badge state">1-qadam</span>
+            <h3>Universitetni toping</h3>
+            <p>Bosh sahifadagi qidiruvga universitet yoki viloyat nomini yozing va mos natijaga o'ting.</p>
+          </article>
+          <article class="feature-card roadmap-card">
+            <span class="badge state">2-qadam</span>
+            <h3>Yangiliklarni kuzating</h3>
+            <p>Qabul muddatlari, abituriyentlar uchun e'lonlar va universitet yangiliklarini tekshirib boring.</p>
+          </article>
+          <article class="feature-card roadmap-card">
+            <span class="badge state">3-qadam</span>
+            <h3>Tanlovlarga qatnashing</h3>
+            <p>Olimpiada va tanlovlar sahifasidan registratsiya sahifalariga o'tib, imkoniyatlardan foydalaning.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="features-section reveal">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Afzallik</span>
+            <h2>Nega University qulay platforma</h2>
+          </div>
+          <p>Oddiy katalog emas, balki qaror qabul qilishga yordam beradigan foydali platforma bo'lishi uchun qurilgan.</p>
+        </div>
+
+        <div class="feature-grid value-grid">
+          <article class="feature-card value-card">
+            <span class="badge">Tezkor</span>
+            <h3>Bitta qidiruv bilan natija</h3>
+            <p>Universitet nomi yozsangiz aynan o'sha OTM, viloyat yozsangiz o'sha hududdagi barcha universitetlar chiqadi.</p>
+          </article>
+          <article class="feature-card value-card">
+            <span class="badge">Foydali</span>
+            <h3>Yangilik va imkoniyat bir joyda</h3>
+            <p>Qabul yangiliklari, olimpiada va tanlovlar alohida sahifalarda jamlangan.</p>
+          </article>
+          <article class="feature-card value-card">
+            <span class="badge">Qulay</span>
+            <h3>Mobil va desktop uchun mos</h3>
+            <p>Sayt telefon, planshet va kompyuterda bir xil qulay foydalanish uchun optimallashtirilgan.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="features-section reveal">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Fikrlar</span>
+            <h2>Foydalanuvchilar nimani qadrlaydi</h2>
+          </div>
+          <p>Abituriyentlar va talabalar uchun eng katta qiymat beradigan jihatlar quyidagilar.</p>
+        </div>
+
+        <div class="feature-grid testimonials-grid">
+          <article class="feature-card testimonial-card">
+            <h3>“Qaysi universitetni tanlashni tezlashtiradi”</h3>
+            <p>Hudud va nom bo'yicha qidiruv tez ishlagani uchun vaqt tejaydi va chalkashlikni kamaytiradi.</p>
+            <strong>Abituriyent uchun qulay</strong>
+          </article>
+          <article class="feature-card testimonial-card">
+            <h3>“Yangiliklarni alohida izlashga hojat qolmaydi”</h3>
+            <p>Qabul, universitet va tanlov yangiliklari bitta ekotizimda berilgani sababli platforma foydaliroq ko'rinadi.</p>
+            <strong>Doimiy kuzatuv uchun</strong>
+          </article>
+          <article class="feature-card testimonial-card">
+            <h3>“Tanlovlarga o'tish tugmasi borligi yaxshi”</h3>
+            <p>Faqat ma'lumot emas, balki amaliy ishtirok sahifasiga olib boradigan tugmalar ham bor.</p>
+            <strong>Imkoniyat izlaydiganlar uchun</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="features-section reveal">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Savollar</span>
+            <h2>Ko'p so'raladigan savollar</h2>
+          </div>
+          <p>Foydalanuvchi birinchi kirganda odatda qaysi savollarni berishini hisobga olib yozildi.</p>
+        </div>
+
+        <div class="faq-list">
+          <article class="feature-card faq-card">
+            <h3>Bu sayt nima uchun kerak?</h3>
+            <p>Universitet tanlash, qabul yangiliklarini kuzatish va tanlovlarga tez kirish uchun.</p>
+          </article>
+          <article class="feature-card faq-card">
+            <h3>Qidiruv qanday ishlaydi?</h3>
+            <p>Universitet nomi aniq yozilsa aynan o'sha chiqadi, viloyat yozilsa o'sha hududdagilar chiqadi.</p>
+          </article>
+          <article class="feature-card faq-card">
+            <h3>Tanlovlar sahifasi nima beradi?</h3>
+            <p>Mahalliy va xalqaro tanlovlar ro'yxatini va qatnashish sahifasiga o'tish tugmalarini beradi.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="features-section contact-section reveal">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Bog'lanish</span>
+            <h2>Biz bilan bog'laning</h2>
+          </div>
+          <p>Savol, taklif yoki hamkorlik bo'lsa, quyidagi forma orqali to'g'ridan-to'g'ri email yuborishingiz mumkin.</p>
+        </div>
+
+        <form
+          class="contact-form"
+          action="mailto:asadbekbahriddinov77777@gmail.com"
+          method="post"
+          enctype="text/plain">
+          <label>
+            <span>Ismingiz</span>
+            <input type="text" name="name" placeholder="Ismingizni yozing" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" placeholder="Email manzilingiz" required>
+          </label>
+          <label class="contact-message">
+            <span>Xabar</span>
+            <textarea name="message" rows="6" placeholder="Xabaringizni yozing" required></textarea>
+          </label>
+          <button class="primary-btn" type="submit">Xabar yuborish</button>
+        </form>
+      </section>
+
+      <section class="features-section reveal cta-section">
+        <div class="cta-panel">
+          <div>
+            <span class="section-kicker">Boshlash</span>
+            <h2>Hozir o'zingizga mos universitetni toping</h2>
+            <p>Bir necha soniyada universitetlar ro'yxati, yangiliklar va tanlovlarni ko'rishni boshlang.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="primary-link" href="universities.html">Katalogga o'tish</a>
+            <a class="soft-link" href="news.html">Yangiliklarni ko'rish</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>University</strong>
+        <p>Oliy ta'lim, qabul, universitetlar va imkoniyatlar uchun yagona qulay katalog.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Bosh sahifa</a>
+        <a href="universities.html">Oliygohlar</a>
+        <a href="news.html">Yangiliklar</a>
+        <a href="scores.html">Ballar</a>
+        <a href="contests.html">Tanlovlar</a>
+      </div>
+      <div class="site-signature">Asadbek Bahriddinov sayti</div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

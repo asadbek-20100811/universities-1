@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University - Oliygohlar</title>
+  <link rel="icon" type="image/png" href="2.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-bg"></div>
+
+  <div class="site-shell">
+    <header class="topbar">
+      <div class="brand-block">
+        <a href="2.png" target="_blank" rel="noreferrer">
+          <img class="brand-logo" src="2.png" alt="University logo">
+        </a>
+        <div>
+          <div class="brand-name">University</div>
+          <p class="brand-note">Oliy ta'lim katalogi</p>
+        </div>
+      </div>
+
+      <nav class="main-nav">
+        <a href="index.html">Bosh sahifa</a>
+        <a href="universities.html" class="is-active">Oliygohlar</a>
+        <a href="news.html">Yangiliklar</a>
+        <a href="scores.html">Ballar</a>
+        <a href="contests.html">Tanlovlar</a>
+      </nav>
+
+      <div class="top-actions">
+        <button class="theme-btn" id="theme-toggle" type="button" aria-label="Tema almashtirish">Tema</button>
+        <a class="login-link" href="login.html">Kirish</a>
+        <a class="admin-link" id="admin-link" href="admin.html">Admin</a>
+        <span class="user-pill" id="user-pill" aria-live="polite"></span>
+      </div>
+    </header>
+
+    <main class="page-content">
+      <section class="catalog-section" id="catalog">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Oliygohlar</span>
+            <h2>O'zbekistondagi universitetlar ro'yxati</h2>
+          </div>
+          <p>ABT 2024 ro'yxatidagi universitetlar lokal ko'rinishda chiqariladi. Nomlar va kirish ballari ABT formatiga moslangan.</p>
+        </div>
+
+        <div class="official-note">
+          <div>
+            <strong>ABT 2024 lokal katalog:</strong> ro'yxat `abt.uz/university` asosida sahifaning o'ziga joylandi.
+            Universitet nomlari ABT dagi bilan bir xil. `Batafsil` bosilganda 2024 grant va kontrakt ballari
+            yo'nalishlar kesimida shu sahifaning o'zida chiqadi.
+          </div>
+          <div class="official-actions official-stats">
+            <div class="stat-chip">
+              <span>Jami</span>
+              <strong id="universities-count">Yuklanmoqda...</strong>
+            </div>
+            <div class="stat-chip">
+              <span>Holat</span>
+              <strong>2026-04-04</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="filters-wrap local-registry-toolbar">
+          <div class="search-box search-box-inline">
+            <input
+              id="registry-search"
+              type="search"
+              placeholder="Universitet nomi yoki manzil bo'yicha qidiring"
+              aria-label="Universitet qidirish">
+            <button id="registry-search-btn" type="button">Qidirish</button>
+          </div>
+          <div class="registry-suggestions" id="registry-suggestions" hidden></div>
+          <div class="type-tabs" id="registry-region-filters"></div>
+        </div>
+
+        <div class="university-grid" id="universities-grid"></div>
+        <div class="empty-registry-state" id="universities-empty" hidden>
+          Qidiruv bo'yicha universitet topilmadi.
+        </div>
+      </section>
+    </main>
+
+    <div class="modal-overlay" id="details-modal" aria-hidden="true">
+      <div class="modal-card">
+        <button class="modal-close" id="modal-close" type="button" aria-label="Yopish">✕</button>
+        <span class="panel-tag">Batafsil</span>
+        <h3 id="modal-title">Universitet</h3>
+
+        <div class="modal-meta">
+          <div class="modal-meta-row"><span>Turi</span><strong id="modal-type">-</strong></div>
+          <div class="modal-meta-row"><span>Hudud</span><strong id="modal-region">-</strong></div>
+          <div class="modal-meta-row"><span>Yo'nalish</span><strong id="modal-directions">-</strong></div>
+          <div class="modal-meta-row"><span>Kontrakt</span><strong id="modal-contract">-</strong></div>
+          <div class="modal-meta-row"><span>Qabul</span><strong id="modal-acceptance">-</strong></div>
+          <div class="modal-meta-row"><span>Veb-sayt</span><a id="modal-website" href="#" target="_blank" rel="noreferrer">-</a></div>
+          <div class="modal-meta-row"><span>Telefon</span><strong id="modal-phone">-</strong></div>
+          <div class="modal-meta-row"><span>Email</span><strong id="modal-email">-</strong></div>
+          <div class="modal-meta-row"><span>Manzil</span><strong id="modal-address">-</strong></div>
+        </div>
+
+        <p id="modal-description"></p>
+        <p id="modal-extra"></p>
+
+        <div class="modal-facts">
+          <h4>Qo'shimcha ma'lumotlar</h4>
+          <ul id="modal-facts-list"></ul>
+        </div>
+
+        <div class="modal-facts">
+          <h4>2024 Kirish Ballari</h4>
+          <div class="scores-table-wrap">
+            <table class="scores-table">
+              <thead>
+                <tr>
+                  <th>Yo'nalish</th>
+                  <th>Shifr</th>
+                  <th>Grant</th>
+                  <th>Kontrakt</th>
+                </tr>
+              </thead>
+              <tbody id="modal-scores-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div>
+        <strong>University</strong>
+        <p>O'zbekistondagi universitetlarni qidirish va saralash uchun yangilanib turadigan katalog.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Bosh sahifa</a>
+        <a href="universities.html">Oliygohlar</a>
+        <a href="news.html">Yangiliklar</a>
+        <a href="scores.html">Ballar</a>
+        <a href="contests.html">Tanlovlar</a>
+      </div>
+      <div class="site-signature">Asadbek Bahriddinov sayti</div>
+    </footer>
+  </div>
+
+  <script src="abt-universities.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
